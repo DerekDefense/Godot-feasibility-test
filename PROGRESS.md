@@ -15,3 +15,5 @@ The imported arm passed its hierarchy, rest, skin and local rotation checks. In 
 Gate commit: `a4c1519`. Direct `git push origin main` failed because the shell has no GitHub credentials. Keep incremental local commits.
 
 Last successful verification: Xvfb execution of `app/tests/rig.gd` with two captures. Next: camera directions and AnimationPlayer sample tests, then canvas composition.
+
+Rig commit: `ba01b56`. Engine animation returned 0°, 30°, 60°, and 90° from two rotation keys. Three orthographic camera setups passed the instance reuse, framing and pose tests. Last successful check: headless `app/tests/rig.gd`. Next: 16 × 16 canvas, proxy controls and PNG export.

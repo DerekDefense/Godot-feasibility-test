@@ -21,12 +21,15 @@ import sys
 
 for path in sorted(Path(sys.argv[1]).glob("probe-*.png")):
     image = Image.open(path).convert("RGB")
-    assert image.size == (480, 360), image.size
+    if image.size != (480, 360):
+        raise ValueError(f"FAIL: unexpected gate screenshot size {image.size}")
     mask = image.point(lambda channel: int(channel > 150) * 255).getchannel("R")
     count = mask.histogram()[255]
     box = mask.getbbox()
-    assert 2500 < count < 9000 and box[0] < 240 < box[2] and box[1] < 180 < box[3], (count, box)
+    if not (2500 < count < 9000 and box[0] < 240 < box[2] and box[1] < 180 < box[3]):
+        raise ValueError(f"FAIL: gate box coverage: {count}, {box}")
     red, green, blue = image.getpixel((240, 180))
-    assert red > 180 and green < 100 and blue < 80, (red, green, blue)
+    if not (red > 180 and green < 100 and blue < 80):
+        raise ValueError(f"FAIL: gate centre colour {(red, green, blue)}")
     print(f"PASS {path.name}: {count} red pixels, bounding box {box}")
 PY

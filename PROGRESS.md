@@ -19,3 +19,7 @@ Last successful verification: Xvfb execution of `app/tests/rig.gd` with two capt
 Rig commit: `ba01b56`. Engine animation returned 0°, 30°, 60°, and 90° from two rotation keys. Three orthographic camera setups passed the instance reuse, framing and pose tests. Last successful check: headless `app/tests/rig.gd`. Next: 16 × 16 canvas, proxy controls and PNG export.
 
 Camera and animation commit: `943de47`. The standalone UI now composes a 640 × 640 viewport with the 16 × 16 canvas. Logic checks passed cell boundaries, draw/erase, proxy independence and PNG export. An X11 mouse click painted the expected cell in a genuine window capture. Last successful command: `./scripts/logic.sh`. Next: full X11 input sequence, rendered-output assertions and defect injection.
+
+Canvas commit: `0ec6c05`. The X11 driver exercised the slider, reset, every direction and sample, mouse drag, erase, opacity, visibility and export. Image analysis passed landmark, silhouette, coverage, overlay and export checks. Four temporary defects failed their expected checks in disposable project copies, followed by a clean retest. I visually inspected the actual standalone captures for the artwork overlay, side view, reduced opacity and hidden proxy.
+
+Last successful full suite: `./scripts/verify.sh out/development-full` (35.042 s). Next: two consecutive final runs, preserve representative evidence, classify F01–F28 and package the incremental history.

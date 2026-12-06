@@ -27,6 +27,7 @@ func run() -> void:
 	check(reference.mesh.skin != null and reference.mesh.skin.get_bind_count() == 2 and
 		reference.mesh.get_node(reference.mesh.skeleton) == rig and
 		reference.mesh.mesh.get_surface_count() >= 3, "imported mesh and two skin binds")
+	verify_skin_weights(reference.mesh)
 	reference.rotate_elbow(90)
 	var rotated := rig.get_bone_pose_rotation(1) * Vector3.RIGHT
 	check(rotated.is_equal_approx(Vector3.UP), "local +Z rotation maps +X to +Y")
@@ -78,3 +79,30 @@ func verify_views_and_samples(reference: Node3D) -> void:
 			and (rig.get_bone_pose_rotation(1) * Vector3.RIGHT).is_equal_approx(Vector3.UP),
 			"camera %d reuses posed model and animation instances" % index)
 	reference.set_direction(0)
+
+func verify_skin_weights(mesh: MeshInstance3D) -> void:
+	var skin := mesh.skin
+	check(skin.get_bind_pose(0).is_equal_approx(Transform3D(Basis.IDENTITY, Vector3(.95, 0, 0)))
+		and skin.get_bind_pose(1).is_equal_approx(Transform3D.IDENTITY), "inverse bind transforms")
+	var vertices_by_joint := [0, 0]
+	var valid := true
+	for surface in range(mesh.mesh.get_surface_count()):
+		var arrays := mesh.mesh.surface_get_arrays(surface)
+		var joints: PackedInt32Array = arrays[Mesh.ARRAY_BONES]
+		var weights: PackedFloat32Array = arrays[Mesh.ARRAY_WEIGHTS]
+		var vertices: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+		if joints.size() != vertices.size() * 4 or weights.size() != joints.size():
+			valid = false
+			continue
+		for vertex in range(vertices.size()):
+			var offset := vertex * 4
+			var joint := joints[offset]
+			if joint not in [0, 1] or not is_equal_approx(weights[offset], 1.0):
+				valid = false
+				continue
+			vertices_by_joint[joint] += 1
+			for slot in range(1, 4):
+				if not is_zero_approx(weights[offset + slot]):
+					valid = false
+	check(valid and vertices_by_joint[0] > 0 and vertices_by_joint[1] > 0,
+		"normalized weights on both joints (%s vertices)" % str(vertices_by_joint))

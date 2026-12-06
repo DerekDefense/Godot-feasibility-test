@@ -17,3 +17,5 @@ Gate commit: `a4c1519`. Direct `git push origin main` failed because the shell h
 Last successful verification: Xvfb execution of `app/tests/rig.gd` with two captures. Next: camera directions and AnimationPlayer sample tests, then canvas composition.
 
 Rig commit: `ba01b56`. Engine animation returned 0°, 30°, 60°, and 90° from two rotation keys. Three orthographic camera setups passed the instance reuse, framing and pose tests. Last successful check: headless `app/tests/rig.gd`. Next: 16 × 16 canvas, proxy controls and PNG export.
+
+Camera and animation commit: `943de47`. The standalone UI now composes a 640 × 640 viewport with the 16 × 16 canvas. Logic checks passed cell boundaries, draw/erase, proxy independence and PNG export. An X11 mouse click painted the expected cell in a genuine window capture. Last successful command: `./scripts/logic.sh`. Next: full X11 input sequence, rendered-output assertions and defect injection.

@@ -1,0 +1,9 @@
+config_version=5
+
+[application]
+config/name="Godot graphical gate"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.03, 0.06, 0.11, 1)

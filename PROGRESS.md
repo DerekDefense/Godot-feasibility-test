@@ -1,0 +1,11 @@
+# Progress
+
+The provided repository cloned successfully. Its main branch is unborn and the repository is empty. Debian 13 x86_64 is available without root privileges. Godot and Xvfb were absent on discovery.
+
+Current milestone: graphical environment gate. Next: download Godot 4.6.3 stable, install X11 utilities locally, and verify rendering before creating the application.
+
+Last successful verification: repository clone only. No experiment commits yet.
+
+The graphical gate passed twice. The 480 × 360 captures each contain 3,768 red box pixels. Godot reported OpenGL 4.5 Compatibility with Mesa 25.0.7 llvmpipe. The sandbox rejects AF_UNIX sockets, so the display script used authenticated TCP within the cloud sandbox.
+
+Last successful verification: `./scripts/gate.sh`. Next: generate the GLB and verify Godot's imported bind poses and runtime bone rotation.

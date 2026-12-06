@@ -1,0 +1,16 @@
+Unix socket unavailable. Using authenticated X11 over TCP inside the cloud sandbox.
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:364)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+PASS imported two-bone hierarchy
+PASS shoulder rest transform
+PASS forearm rest transform
+PASS imported mesh and two skin binds
+PASS local +Z rotation maps +X to +Y
+PASS rotation preserves elbow pivot
+PASS rotation preserves upper arm pose
+PASS reset restores rest pose
+PASS capture rig at 0 degrees
+PASS capture rig at 90 degrees

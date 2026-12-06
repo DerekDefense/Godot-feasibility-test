@@ -1,0 +1,16 @@
+config_version=5
+
+[application]
+config/name="Pixel Reference Lab"
+run/main_scene="res://studio.tscn"
+
+[display]
+window/size/viewport_width=800
+window/size/viewport_height=570
+window/size/resizable=false
+window/vsync/vsync_mode=0
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.065, 0.085, 0.12, 1)

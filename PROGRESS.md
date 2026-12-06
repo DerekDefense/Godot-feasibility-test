@@ -9,3 +9,9 @@ Last successful verification: repository clone only. No experiment commits yet.
 The graphical gate passed twice. The 480 × 360 captures each contain 3,768 red box pixels. Godot reported OpenGL 4.5 Compatibility with Mesa 25.0.7 llvmpipe. The sandbox rejects AF_UNIX sockets, so the display script used authenticated TCP within the cloud sandbox.
 
 Last successful verification: `./scripts/gate.sh`. Next: generate the GLB and verify Godot's imported bind poses and runtime bone rotation.
+
+The imported arm passed its hierarchy, rest, skin and local rotation checks. In graphical captures its amber forearm centroid moved from (518, 347) to (404, 241) at 90°. Nineteen version-matched class XML references are available after `./scripts/docs.sh`.
+
+Gate commit: `a4c1519`. Direct `git push origin main` failed because the shell has no GitHub credentials. Keep incremental local commits.
+
+Last successful verification: Xvfb execution of `app/tests/rig.gd` with two captures. Next: camera directions and AnimationPlayer sample tests, then canvas composition.

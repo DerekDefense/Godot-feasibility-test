@@ -1,0 +1,7 @@
+Unix socket unavailable. Using authenticated X11 over TCP inside the cloud sandbox.
+METRIC startup_to_canvas_s=0.552
+METRIC VmHWM:	  208988 kB
+METRIC Threads:	24
+X11 input sequence and independent window capture complete
+FAIL: rest has visible arm geometry (amber 0, teal 0)
+PASS rest is an 800 × 570 window capture

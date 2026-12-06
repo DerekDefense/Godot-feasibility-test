@@ -1,0 +1,56 @@
+PASS rest is an 800 × 570 window capture
+PASS rest has visible arm geometry (amber 8428, teal 12374)
+PASS rest arm geometry stays within the canvas
+PASS rest forearm centroid (339.2, 291.7) near orthographic prediction (339.1, 288.5)
+PASS slider-90 is an 800 × 570 window capture
+PASS slider-90 has visible arm geometry (amber 8045, teal 12272)
+PASS slider-90 arm geometry stays within the canvas
+PASS slider-90 forearm centroid (243.2, 203.5) near orthographic prediction (240.0, 199.8)
+PASS slider moves rendered mesh substantially
+PASS reset is an 800 × 570 window capture
+PASS reset restores the rest canvas
+PASS sample-1 is an 800 × 570 window capture
+PASS sample-1 has visible arm geometry (amber 8428, teal 12374)
+PASS sample-1 arm geometry stays within the canvas
+PASS sample-1 forearm centroid (339.2, 291.7) near orthographic prediction (339.1, 288.5)
+PASS sample-2 is an 800 × 570 window capture
+PASS sample-2 has visible arm geometry (amber 8735, teal 12374)
+PASS sample-2 arm geometry stays within the canvas
+PASS sample-2 forearm centroid (324.4, 247.8) near orthographic prediction (325.8, 244.2)
+PASS sample-3 is an 800 × 570 window capture
+PASS sample-3 has visible arm geometry (amber 8480, teal 12374)
+PASS sample-3 arm geometry stays within the canvas
+PASS sample-3 forearm centroid (289.9, 216.4) near orthographic prediction (289.5, 211.7)
+PASS sample-4 is an 800 × 570 window capture
+PASS sample-4 has visible arm geometry (amber 8045, teal 12272)
+PASS sample-4 arm geometry stays within the canvas
+PASS sample-4 forearm centroid (243.2, 203.5) near orthographic prediction (240.0, 199.8)
+PASS adjacent samples produce distinct visible poses
+PASS up is an 800 × 570 window capture
+PASS up has visible arm geometry (amber 8480, teal 12374)
+PASS up arm geometry stays within the canvas
+PASS up forearm centroid (289.9, 216.4) near orthographic prediction (289.5, 211.7)
+PASS left is an 800 × 570 window capture
+PASS left has visible arm geometry (amber 6481, teal 8851)
+PASS left arm geometry stays within the canvas
+PASS left forearm centroid (240.8, 192.1) near orthographic prediction (240.0, 189.6)
+PASS down is an 800 × 570 window capture
+PASS down has visible arm geometry (amber 8497, teal 12373)
+PASS down arm geometry stays within the canvas
+PASS down forearm centroid (189.4, 215.1) near orthographic prediction (190.5, 211.7)
+PASS orthographic directions give three distinct silhouettes
+PASS painted is an 800 × 570 window capture
+PASS mouse drag and over-proxy click exact, sharp artwork cells [(2, 3), (3, 3), (4, 3), (4, 9), (5, 3)] (4500 pixels)
+PASS artwork is an 800 × 570 window capture
+PASS eraser exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS artwork composites in front of teal reference at cell (4, 9)
+PASS opacity is an 800 × 570 window capture
+PASS reduced opacity exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS hidden is an 800 × 570 window capture
+PASS hidden proxy exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS empty-canvas is an 800 × 570 window capture
+PASS hiding proxy completely removes its contribution and preserves grid and art
+PASS opacity slider leaves 21.9% of opaque proxy RGB contrast
+PASS exported PNG is 16 × 16 (got (16, 16))
+PASS export retains RGBA transparency
+PASS export matches all authored and transparent pixels and excludes reference and UI

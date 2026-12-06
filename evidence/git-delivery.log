@@ -1,0 +1,18 @@
+Repository: https://github.com/DerekDefense/Godot-feasibility-test.git
+Initial clone succeeded and reported an empty repository.
+
+push-01.log — GIT_TERMINAL_PROMPT=0 git push origin main
+fatal: could not read Username for 'https://github.com': terminal prompts disabled
+
+push-02.log — GIT_TERMINAL_PROMPT=0 git push origin main
+fatal: could not read Username for 'https://github.com': terminal prompts disabled
+
+push-03.log — GIT_TERMINAL_PROMPT=0 git push origin main
+fatal: could not read Username for 'https://github.com': terminal prompts disabled
+
+push-04.log — GIT_TERMINAL_PROMPT=0 git push origin main
+fatal: could not read Username for 'https://github.com': terminal prompts disabled
+
+push-05.log — GIT_TERMINAL_PROMPT=0 git push origin main
+fatal: could not read Username for 'https://github.com': terminal prompts disabled
+You are not logged into any GitHub hosts. To log in, run: gh auth login

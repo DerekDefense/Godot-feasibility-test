@@ -1,0 +1,6 @@
+Unix socket unavailable. Using authenticated X11 over TCP inside the cloud sandbox.
+METRIC startup_to_canvas_s=0.556
+METRIC slider_to_observed_change_s=0.111
+METRIC VmHWM:	  215832 kB
+METRIC Threads:	24
+X11 input sequence and independent window capture complete

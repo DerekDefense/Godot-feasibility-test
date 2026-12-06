@@ -1,25 +1,30 @@
 # Progress
 
-The provided repository cloned successfully. Its main branch is unborn and the repository is empty. Debian 13 x86_64 is available without root privileges. Godot and Xvfb were absent on discovery.
+All local experiment milestones are complete. The recommendation is CONDITIONAL GO. See [RESULTS.md](RESULTS.md) for the F01–F28 matrix, timings and the remaining external dependency.
 
-Current milestone: graphical environment gate. Next: download Godot 4.6.3 stable, install X11 utilities locally, and verify rendering before creating the application.
+| Checkpoint | Commit | Verification |
+|---|---|---|
+| Environment and graphical gate | `a4c1519` | Godot installed, project imported, GDScript executed and two genuine coloured 3D captures passed. |
+| GLB and runtime bone manipulation | `ba01b56` | Imported hierarchy and skin verified. Internal 90° rotation and rendered movement passed. |
+| Camera and animation | `943de47` | Three orthographic directions maintained scale and elevation. Two linear keys yielded 0°, 30°, 60° and 90°. |
+| Canvas, composition and PNG export | `0ec6c05` | Registration, nearest filter, pixel boundaries, draw/erase, independence and PNG assertions passed. X11 smoke input painted a known cell. |
+| Automated verification | `16c723c` | X11 controls, independent window screenshots, image analysis, isolated negative controls and clean retests passed. |
+| Results and evidence | Tip of `main` in the supplied bundle | Representative PNGs, logs, matrix, timings and setup instructions preserved. |
 
-Last successful verification: repository clone only. No experiment commits yet.
+Last successful verification commands:
 
-The graphical gate passed twice. The 480 × 360 captures each contain 3,768 red box pixels. Godot reported OpenGL 4.5 Compatibility with Mesa 25.0.7 llvmpipe. The sandbox rejects AF_UNIX sockets, so the display script used authenticated TCP within the cloud sandbox.
+```bash
+./scripts/verify.sh out/repeat-1
+./scripts/verify.sh out/repeat-2
+```
 
-Last successful verification: `./scripts/gate.sh`. Next: generate the GLB and verify Godot's imported bind poses and runtime bone rotation.
+These consecutive runs exited 0 in 35.182 s and 34.843 s. Open `evidence/verify-run-1.log` and `evidence/verify-run-2.log` for preserved records. The four deliberately broken copies exited 1 at their intended checks and clean tests passed afterward.
 
-The imported arm passed its hierarchy, rest, skin and local rotation checks. In graphical captures its amber forearm centroid moved from (518, 347) to (404, 241) at 90°. Nineteen version-matched class XML references are available after `./scripts/docs.sh`.
+## Resume and delivery
 
-Gate commit: `a4c1519`. Direct `git push origin main` failed because the shell has no GitHub credentials. Keep incremental local commits.
+1. Restore the repo with `git clone -b main Godot-feasibility-test.bundle Godot-feasibility-test` if the current checkout is unavailable.
+2. Run `./scripts/setup.sh`, `./scripts/docs.sh`, then `./scripts/verify.sh`. A fresh output directory is printed at completion.
+3. Compare `out/<run>/graphics/` to `evidence/screens/`. If a check fails, start with the failing stage log and its captures.
+4. When authorized GitHub credentials are provided to the Git executor, set `origin` to `https://github.com/DerekDefense/Godot-feasibility-test.git`, inspect remote refs, then use `git push origin main` under the repository's branch protections.
 
-Last successful verification: Xvfb execution of `app/tests/rig.gd` with two captures. Next: camera directions and AnimationPlayer sample tests, then canvas composition.
-
-Rig commit: `ba01b56`. Engine animation returned 0°, 30°, 60°, and 90° from two rotation keys. Three orthographic camera setups passed the instance reuse, framing and pose tests. Last successful check: headless `app/tests/rig.gd`. Next: 16 × 16 canvas, proxy controls and PNG export.
-
-Camera and animation commit: `943de47`. The standalone UI now composes a 640 × 640 viewport with the 16 × 16 canvas. Logic checks passed cell boundaries, draw/erase, proxy independence and PNG export. An X11 mouse click painted the expected cell in a genuine window capture. Last successful command: `./scripts/logic.sh`. Next: full X11 input sequence, rendered-output assertions and defect injection.
-
-Canvas commit: `0ec6c05`. The X11 driver exercised the slider, reset, every direction and sample, mouse drag, erase, opacity, visibility and export. Image analysis passed landmark, silhouette, coverage, overlay and export checks. Four temporary defects failed their expected checks in disposable project copies, followed by a clean retest. I visually inspected the actual standalone captures for the artwork overlay, side view, reduced opacity and hidden proxy.
-
-Last successful full suite: `./scripts/verify.sh out/development-full` (35.042 s). Next: two consecutive final runs, preserve representative evidence, classify F01–F28 and package the incremental history.
+The Git executor could clone the initially empty remote but could not authenticate a push. `evidence/git-delivery.log` has the checkpoint failures. macOS and iPadOS deployment remain outside this Linux experiment. Current technical milestone: completed.

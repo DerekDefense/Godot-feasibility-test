@@ -1,0 +1,361 @@
+
+[environment]
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+x86_64
+4.6.3.stable.official.7d41c59c4
+xdotool version 3.20160805.1
+Python 3.12.16 | Pillow 13.0.0
+Unix socket unavailable. Using authenticated X11 over TCP inside the cloud sandbox.
+X.Org version: 21.1.16
+  dimensions:    1024x768 pixels (260x195 millimeters)
+  depth of root window:    24 planes
+name of display: 127.0.0.1:634
+display: 127.0.0.1:634  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: Mesa (0xffffffff)
+    Device: llvmpipe (LLVM 19.1.7, 256 bits) (0xffffffff)
+    Version: 25.0.7
+    Accelerated: no
+    Video memory: 9967MB
+    Unified memory: yes
+    Preferred profile: core (0x1)
+    Max core profile version: 4.5
+    Max compat profile version: 4.5
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+Memory info (GL_ATI_meminfo):
+    VBO free memory - total: 31 MB, largest block: 31 MB
+    VBO free aux. memory - total: 9179 MB, largest block: 9179 MB
+    Texture free memory - total: 31 MB, largest block: 31 MB
+    Texture free aux. memory - total: 9179 MB, largest block: 9179 MB
+    Renderbuffer free memory - total: 31 MB, largest block: 31 MB
+    Renderbuffer free aux. memory - total: 9179 MB, largest block: 9179 MB
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 4293017698 MB
+    Total available memory: 4293027665 MB
+    Currently available dedicated video memory: 31 MB
+OpenGL vendor string: Mesa
+OpenGL renderer string: llvmpipe (LLVM 19.1.7, 256 bits)
+OpenGL core profile version string: 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1
+OpenGL core profile shading language version string: 4.50
+OpenGL core profile context flags: (none)
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1
+OpenGL shading language version string: 4.50
+OpenGL context flags: (none)
+OpenGL profile mask: compatibility profile
+
+OpenGL ES profile version string: OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+
+environment duration: 0.161 s
+
+[gate]
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+x86_64
+4.6.3.stable.official.7d41c59c4
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+Gate GDScript vector check: true
+Unix socket unavailable. Using authenticated X11 over TCP inside the cloud sandbox.
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:364)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+Gate render capture: 0
+Unix socket unavailable. Using authenticated X11 over TCP inside the cloud sandbox.
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:364)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+Gate render capture: 0
+PASS probe-1.png: 3768 red pixels, bounding box (205, 148, 272, 218)
+PASS probe-2.png: 3768 red pixels, bounding box (205, 148, 272, 218)
+gate duration: 4.546 s
+
+[docs]
+Validated 19 Godot 4.6.3 class references
+docs duration: 0.029 s
+
+[import]
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+import duration: 2.956 s
+
+[logic]
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS imported two-bone hierarchy
+PASS shoulder rest transform
+PASS forearm rest transform
+PASS imported mesh and two skin binds
+PASS inverse bind transforms
+PASS normalized weights on both joints ([408, 540] vertices)
+PASS local +Z rotation maps +X to +Y
+PASS rotation preserves elbow pivot
+PASS rotation preserves upper arm pose
+PASS reset restores rest pose
+PASS AnimationPlayer has two linear endpoint keys
+PASS sample 1 expected 0°, got 0.0000°
+PASS sample 2 expected 30°, got 30.0000°
+PASS sample 3 expected 60°, got 60.0000°
+PASS sample 4 expected 90°, got 90.0000°
+PASS camera 0 preserves elevation, scale and target
+PASS camera 0 reuses posed model and animation instances
+PASS camera 1 preserves elevation, scale and target
+PASS camera 1 reuses posed model and animation instances
+PASS camera 2 preserves elevation, scale and target
+PASS camera 2 reuses posed model and animation instances
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS 16 × 16 RGBA canvas begins transparent
+PASS pixel coordinate (0.0, 0.0)
+PASS pixel coordinate (29.99, 29.99)
+PASS pixel coordinate (30.0, 30.0)
+PASS pixel coordinate (479.99, 479.99)
+PASS pixel coordinate (480.0, 479.0)
+PASS pixel coordinate (-0.1, 7.0)
+PASS pixel coordinate (479.0, 480.0)
+PASS nearest artwork filter and registered 640 × 640 proxy
+PASS three authored pixels have exact RGBA bytes
+PASS proxy opacity, visibility, direction and pose preserve artwork bytes
+PASS export writes PNG
+PASS export dimensions
+PASS export matches exact RGBA bytes
+logic duration: 0.294 s
+
+[graphics]
+Unix socket unavailable. Using authenticated X11 over TCP inside the cloud sandbox.
+METRIC startup_to_canvas_s=0.556
+METRIC slider_to_observed_change_s=0.111
+METRIC VmHWM:	  215832 kB
+METRIC Threads:	24
+X11 input sequence and independent window capture complete
+PASS rest is an 800 × 570 window capture
+PASS rest has visible arm geometry (amber 8428, teal 12374)
+PASS rest arm geometry stays within the canvas
+PASS rest forearm centroid (339.2, 291.7) near orthographic prediction (339.1, 288.5)
+PASS slider-90 is an 800 × 570 window capture
+PASS slider-90 has visible arm geometry (amber 8045, teal 12272)
+PASS slider-90 arm geometry stays within the canvas
+PASS slider-90 forearm centroid (243.2, 203.5) near orthographic prediction (240.0, 199.8)
+PASS slider moves rendered mesh substantially
+PASS reset is an 800 × 570 window capture
+PASS reset restores the rest canvas
+PASS sample-1 is an 800 × 570 window capture
+PASS sample-1 has visible arm geometry (amber 8428, teal 12374)
+PASS sample-1 arm geometry stays within the canvas
+PASS sample-1 forearm centroid (339.2, 291.7) near orthographic prediction (339.1, 288.5)
+PASS sample-2 is an 800 × 570 window capture
+PASS sample-2 has visible arm geometry (amber 8735, teal 12374)
+PASS sample-2 arm geometry stays within the canvas
+PASS sample-2 forearm centroid (324.4, 247.8) near orthographic prediction (325.8, 244.2)
+PASS sample-3 is an 800 × 570 window capture
+PASS sample-3 has visible arm geometry (amber 8480, teal 12374)
+PASS sample-3 arm geometry stays within the canvas
+PASS sample-3 forearm centroid (289.9, 216.4) near orthographic prediction (289.5, 211.7)
+PASS sample-4 is an 800 × 570 window capture
+PASS sample-4 has visible arm geometry (amber 8045, teal 12272)
+PASS sample-4 arm geometry stays within the canvas
+PASS sample-4 forearm centroid (243.2, 203.5) near orthographic prediction (240.0, 199.8)
+PASS adjacent samples produce distinct visible poses
+PASS up is an 800 × 570 window capture
+PASS up has visible arm geometry (amber 8480, teal 12374)
+PASS up arm geometry stays within the canvas
+PASS up forearm centroid (289.9, 216.4) near orthographic prediction (289.5, 211.7)
+PASS left is an 800 × 570 window capture
+PASS left has visible arm geometry (amber 6481, teal 8851)
+PASS left arm geometry stays within the canvas
+PASS left forearm centroid (240.8, 192.1) near orthographic prediction (240.0, 189.6)
+PASS down is an 800 × 570 window capture
+PASS down has visible arm geometry (amber 8497, teal 12373)
+PASS down arm geometry stays within the canvas
+PASS down forearm centroid (189.4, 215.1) near orthographic prediction (190.5, 211.7)
+PASS orthographic directions give three distinct silhouettes
+PASS painted is an 800 × 570 window capture
+PASS mouse drag and over-proxy click exact, sharp artwork cells [(2, 3), (3, 3), (4, 3), (4, 9), (5, 3)] (4500 pixels)
+PASS artwork is an 800 × 570 window capture
+PASS eraser exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS artwork composites in front of teal reference at cell (4, 9)
+PASS opacity is an 800 × 570 window capture
+PASS reduced opacity exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS hidden is an 800 × 570 window capture
+PASS hidden proxy exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS empty-canvas is an 800 × 570 window capture
+PASS hiding proxy completely removes its contribution and preserves grid and art
+PASS opacity slider leaves 21.9% of opaque proxy RGB contrast
+PASS exported PNG is 16 × 16 (got (16, 16))
+PASS export retains RGBA transparency
+PASS export matches all authored and transparent pixels and excludes reference and UI
+graphics duration: 4.124 s
+
+[negative]
+PASS negative control sample-angle: exit 1, observed FAIL sample 3 expected 60°
+PASS negative control pixel-coordinate: exit 1, observed FAIL pixel coordinate (0.0, 0.0)
+PASS negative control export-size: exit 1, observed FAIL export dimensions
+PASS negative control missing-reference: exit 1, observed FAIL: rest has visible arm geometry (amber 0, teal 0)
+All deliberate defects were confined to disposable copies.
+negative duration: 18.268 s
+
+[retest after negative controls]
+
+[retest-logic]
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS imported two-bone hierarchy
+PASS shoulder rest transform
+PASS forearm rest transform
+PASS imported mesh and two skin binds
+PASS inverse bind transforms
+PASS normalized weights on both joints ([408, 540] vertices)
+PASS local +Z rotation maps +X to +Y
+PASS rotation preserves elbow pivot
+PASS rotation preserves upper arm pose
+PASS reset restores rest pose
+PASS AnimationPlayer has two linear endpoint keys
+PASS sample 1 expected 0°, got 0.0000°
+PASS sample 2 expected 30°, got 30.0000°
+PASS sample 3 expected 60°, got 60.0000°
+PASS sample 4 expected 90°, got 90.0000°
+PASS camera 0 preserves elevation, scale and target
+PASS camera 0 reuses posed model and animation instances
+PASS camera 1 preserves elevation, scale and target
+PASS camera 1 reuses posed model and animation instances
+PASS camera 2 preserves elevation, scale and target
+PASS camera 2 reuses posed model and animation instances
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS 16 × 16 RGBA canvas begins transparent
+PASS pixel coordinate (0.0, 0.0)
+PASS pixel coordinate (29.99, 29.99)
+PASS pixel coordinate (30.0, 30.0)
+PASS pixel coordinate (479.99, 479.99)
+PASS pixel coordinate (480.0, 479.0)
+PASS pixel coordinate (-0.1, 7.0)
+PASS pixel coordinate (479.0, 480.0)
+PASS nearest artwork filter and registered 640 × 640 proxy
+PASS three authored pixels have exact RGBA bytes
+PASS proxy opacity, visibility, direction and pose preserve artwork bytes
+PASS export writes PNG
+PASS export dimensions
+PASS export matches exact RGBA bytes
+retest-logic duration: 0.308 s
+
+[retest-graphics]
+Unix socket unavailable. Using authenticated X11 over TCP inside the cloud sandbox.
+METRIC startup_to_canvas_s=0.552
+METRIC slider_to_observed_change_s=0.116
+METRIC VmHWM:	  215536 kB
+METRIC Threads:	24
+X11 input sequence and independent window capture complete
+PASS rest is an 800 × 570 window capture
+PASS rest has visible arm geometry (amber 8428, teal 12374)
+PASS rest arm geometry stays within the canvas
+PASS rest forearm centroid (339.2, 291.7) near orthographic prediction (339.1, 288.5)
+PASS slider-90 is an 800 × 570 window capture
+PASS slider-90 has visible arm geometry (amber 8045, teal 12272)
+PASS slider-90 arm geometry stays within the canvas
+PASS slider-90 forearm centroid (243.2, 203.5) near orthographic prediction (240.0, 199.8)
+PASS slider moves rendered mesh substantially
+PASS reset is an 800 × 570 window capture
+PASS reset restores the rest canvas
+PASS sample-1 is an 800 × 570 window capture
+PASS sample-1 has visible arm geometry (amber 8428, teal 12374)
+PASS sample-1 arm geometry stays within the canvas
+PASS sample-1 forearm centroid (339.2, 291.7) near orthographic prediction (339.1, 288.5)
+PASS sample-2 is an 800 × 570 window capture
+PASS sample-2 has visible arm geometry (amber 8735, teal 12374)
+PASS sample-2 arm geometry stays within the canvas
+PASS sample-2 forearm centroid (324.4, 247.8) near orthographic prediction (325.8, 244.2)
+PASS sample-3 is an 800 × 570 window capture
+PASS sample-3 has visible arm geometry (amber 8480, teal 12374)
+PASS sample-3 arm geometry stays within the canvas
+PASS sample-3 forearm centroid (289.9, 216.4) near orthographic prediction (289.5, 211.7)
+PASS sample-4 is an 800 × 570 window capture
+PASS sample-4 has visible arm geometry (amber 8045, teal 12272)
+PASS sample-4 arm geometry stays within the canvas
+PASS sample-4 forearm centroid (243.2, 203.5) near orthographic prediction (240.0, 199.8)
+PASS adjacent samples produce distinct visible poses
+PASS up is an 800 × 570 window capture
+PASS up has visible arm geometry (amber 8480, teal 12374)
+PASS up arm geometry stays within the canvas
+PASS up forearm centroid (289.9, 216.4) near orthographic prediction (289.5, 211.7)
+PASS left is an 800 × 570 window capture
+PASS left has visible arm geometry (amber 6481, teal 8851)
+PASS left arm geometry stays within the canvas
+PASS left forearm centroid (240.8, 192.1) near orthographic prediction (240.0, 189.6)
+PASS down is an 800 × 570 window capture
+PASS down has visible arm geometry (amber 8497, teal 12373)
+PASS down arm geometry stays within the canvas
+PASS down forearm centroid (189.4, 215.1) near orthographic prediction (190.5, 211.7)
+PASS orthographic directions give three distinct silhouettes
+PASS painted is an 800 × 570 window capture
+PASS mouse drag and over-proxy click exact, sharp artwork cells [(2, 3), (3, 3), (4, 3), (4, 9), (5, 3)] (4500 pixels)
+PASS artwork is an 800 × 570 window capture
+PASS eraser exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS artwork composites in front of teal reference at cell (4, 9)
+PASS opacity is an 800 × 570 window capture
+PASS reduced opacity exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS hidden is an 800 × 570 window capture
+PASS hidden proxy exact, sharp artwork cells [(2, 3), (4, 3), (4, 9), (5, 3)] (3600 pixels)
+PASS empty-canvas is an 800 × 570 window capture
+PASS hiding proxy completely removes its contribution and preserves grid and art
+PASS opacity slider leaves 21.9% of opaque proxy RGB contrast
+PASS exported PNG is 16 × 16 (got (16, 16))
+PASS export retains RGBA transparency
+PASS export matches all authored and transparent pixels and excludes reference and UI
+retest-graphics duration: 4.137 s
+Verification: PASS, 34.843 s, stage complete, exit 0
+Diagnostics: /workspace/scratch/d7d0db02e8cb/experiment/out/repeat-2

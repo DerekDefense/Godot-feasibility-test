@@ -1,0 +1,39 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS imported two-bone hierarchy
+PASS shoulder rest transform
+PASS forearm rest transform
+PASS imported mesh and two skin binds
+PASS inverse bind transforms
+PASS normalized weights on both joints ([408, 540] vertices)
+PASS local +Z rotation maps +X to +Y
+PASS rotation preserves elbow pivot
+PASS rotation preserves upper arm pose
+PASS reset restores rest pose
+PASS AnimationPlayer has two linear endpoint keys
+PASS sample 1 expected 0°, got 0.0000°
+PASS sample 2 expected 30°, got 30.0000°
+PASS sample 3 expected 60°, got 60.0000°
+PASS sample 4 expected 90°, got 90.0000°
+PASS camera 0 preserves elevation, scale and target
+PASS camera 0 reuses posed model and animation instances
+PASS camera 1 preserves elevation, scale and target
+PASS camera 1 reuses posed model and animation instances
+PASS camera 2 preserves elevation, scale and target
+PASS camera 2 reuses posed model and animation instances
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS 16 × 16 RGBA canvas begins transparent
+PASS pixel coordinate (0.0, 0.0)
+PASS pixel coordinate (29.99, 29.99)
+PASS pixel coordinate (30.0, 30.0)
+PASS pixel coordinate (479.99, 479.99)
+PASS pixel coordinate (480.0, 479.0)
+PASS pixel coordinate (-0.1, 7.0)
+PASS pixel coordinate (479.0, 480.0)
+PASS nearest artwork filter and registered 640 × 640 proxy
+PASS three authored pixels have exact RGBA bytes
+PASS proxy opacity, visibility, direction and pose preserve artwork bytes
+PASS export writes PNG
+FAIL export dimensions
+FAIL export matches exact RGBA bytes

@@ -1,0 +1,5 @@
+PASS negative control sample-angle: exit 1, observed FAIL sample 3 expected 60°
+PASS negative control pixel-coordinate: exit 1, observed FAIL pixel coordinate (0.0, 0.0)
+PASS negative control export-size: exit 1, observed FAIL export dimensions
+PASS negative control missing-reference: exit 1, observed FAIL: rest has visible arm geometry (amber 0, teal 0)
+All deliberate defects were confined to disposable copies.
